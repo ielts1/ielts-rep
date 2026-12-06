@@ -10,4 +10,5 @@ window.FULL_TESTS = [
   { n: 8, d: "18 Jul 2026", free: true },
   { n: 9, d: "28 May 2026", free: true },
   { n: 10, d: "22 Jan 2026", free: true },
+  { n: 11, d: "October 2026", free: true },
 ];
